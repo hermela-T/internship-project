@@ -1,0 +1,7 @@
+{
+  "name": "crops recommendation system",
+  "description": "Smart farming app for crop recommendation based on soil and weather data.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
