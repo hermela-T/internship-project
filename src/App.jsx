@@ -71,7 +71,7 @@ export default function App() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center space-x-2 cursor-pointer" onClick={goToHome}>
               <Leaf className="h-8 w-8 text-emerald-600" />
-              <h1 className="text-2xl font-bold text-emerald-800 tracking-tight">CropSense</h1>
+              <h1 className="text-2xl font-bold text-emerald-800 tracking-tight">Crop</h1>
             </div>
             
             <nav className="hidden md:flex space-x-8 items-center">
@@ -168,7 +168,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
-              <h4 className="text-white text-lg font-bold mb-4 flex items-center"><Leaf className="mr-2 text-emerald-500" size={20} /> CropSense</h4>
+              <h4 className="text-white text-lg font-bold mb-4 flex items-center"><Leaf className="mr-2 text-emerald-500" size={20} /> Crops</h4>
               <p className="text-sm leading-relaxed">Empowering farmers with AI-driven insights for a sustainable future.</p>
             </div>
             <div>
@@ -182,13 +182,13 @@ export default function App() {
             <div>
               <h4 className="text-white text-lg font-bold mb-4">Contact</h4>
               <ul className="space-y-2 text-sm">
-                <li>support@cropsense.com</li>
-                <li>+1 (555) 123-4567</li>
+                <li>internship@cropsense.com</li>
+                <li>251934730433</li>
               </ul>
             </div>
           </div>
           <div className="mt-12 pt-8 border-t border-slate-800 text-sm text-center">
-            <p>© {new Date().getFullYear()} CropSense. Powered by AI Studio.</p>
+            <p>© {new Date().getFullYear()} Croprecommendation. Powered by gemini.</p>
           </div>
         </div>
       </motion.footer>

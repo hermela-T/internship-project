@@ -6,7 +6,7 @@ import { GoogleGenAI } from "@google/genai";
 export default function Chatbot() {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState([
-    { id: 1, text: "Hello! I'm your CropSense assistant. How can I help you with your farming today?", sender: 'bot' }
+    { id: 1, text: "Hello! I'm your Croprecommendation assistant. How can I help you with your farming today?", sender: 'bot' }
   ]);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
@@ -31,7 +31,7 @@ export default function Chatbot() {
 
     try {
       const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
-      const prompt = `You are a helpful agricultural assistant named CropSense Assistant. 
+      const prompt = `You are a helpful agricultural assistant named Croprecommendation Assistant. 
       Answer the following question from a farmer concisely and accurately: "${input}"`;
 
       const response = await ai.models.generateContent({
@@ -73,7 +73,7 @@ export default function Chatbot() {
             <div className="bg-emerald-600 text-white p-4 flex justify-between items-center">
               <div className="flex items-center space-x-2">
                 <Bot size={24} />
-                <span className="font-bold">CropSense Assistant</span>
+                <span className="font-bold">Croprecommendation Assistant</span>
               </div>
               <button onClick={() => setIsOpen(false)} className="text-emerald-100 hover:text-white transition-colors">
                 <X size={20} />
