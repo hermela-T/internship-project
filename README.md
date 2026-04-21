@@ -1,4 +1,4 @@
-# Crop Recommendation System (CropSense)
+# Crop Recommendation System 
 
 A full-stack smart farming application that provides intelligent crop recommendations based on soil conditions and weather data. Powered by Google's Gemini AI, this platform helps farmers and agricultural enthusiasts make data-driven decisions for their land.
 
@@ -86,5 +86,3 @@ If you want to build the app for production deployment:
    npm start
    ```
 
-## 📝 License
-This project is open-source and available under the MIT License.
