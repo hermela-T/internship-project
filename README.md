@@ -48,7 +48,7 @@ Create a file named `.env` in the root directory of the project. Add the followi
 
 ```env
 # MongoDB Connection String (Replace with your actual local or Atlas URI)
-MONGODB_URI=mongodb://localhost:27017/cropsense
+MONGODB_URI=mongodb://localhost:27017/crops
 
 # Secret key for signing JWT tokens (Use a strong, random string)
 JWT_SECRET=your_super_secret_jwt_key_here
