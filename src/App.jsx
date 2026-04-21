@@ -184,11 +184,12 @@ export default function App() {
               <ul className="space-y-2 text-sm">
                 <li>internship@cropsense.com</li>
                 <li>251934730433</li>
+                <li>251952678733</li>
               </ul>
             </div>
           </div>
           <div className="mt-12 pt-8 border-t border-slate-800 text-sm text-center">
-            <p>© {new Date().getFullYear()} Croprecommendation. Powered by gemini.</p>
+            <p>© {new Date().getFullYear()} Croprecommendation. Powered by AI.</p>
           </div>
         </div>
       </motion.footer>
