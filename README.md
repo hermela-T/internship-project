@@ -66,14 +66,13 @@ npm run dev
 ```
 
 This single command uses `tsx` to start the Express backend, which automatically serves the Vite frontend via middleware. 
-
-### 5. Access the App
+ 5. Access the App
 Open your web browser and navigate to:
-**http://localhost:3000**
+http://localhost:3000**
 
 ---
 
-## 📦 Production Build
+ Production Build
 
 If you want to build the app for production deployment:
 
